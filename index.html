@@ -161,6 +161,34 @@
       box-shadow: 0 14px 30px -10px rgba(20, 40, 65, 0.12);
     }
 
+    html[lang="ar"] .analytical-grid h1:not(.font-mono),
+    html[lang="ar"] .analytical-grid h2:not(.font-mono),
+    html[lang="ar"] .analytical-grid p:not(.font-mono),
+    html[lang="ar"] .analytical-grid span:not(.font-mono),
+    html[lang="ar"] .analytical-grid button:not(.font-mono) {
+      letter-spacing: 0;
+    }
+
+    html[lang="ar"] .analytical-grid h1 {
+      line-height: 1.5 !important;
+    }
+
+    html[lang="ar"] .analytical-grid p {
+      line-height: 1.7 !important;
+    }
+
+    html[lang="ar"] .analytical-grid .space-y-6 > * + * {
+      margin-top: 1.75rem !important;
+    }
+
+    html[lang="ar"] .analytical-grid #heroStageCaption {
+      margin-top: 1rem !important;
+    }
+
+    html[lang="ar"] .analytical-grid .grid.grid-cols-3 {
+      row-gap: 0.75rem;
+    }
+
     /* Respect reduced motion preferences */
     @media (prefers-reduced-motion: reduce) {
       .wave-line, .wave-line-slow, .focal-node, .rising-arrow-group, .fda-scanner {
@@ -251,7 +279,7 @@
 
           <!-- Main Headline -->
           <h1 class="text-2xl sm:text-4xl lg:text-[42px] font-bold text-brandNavy leading-[1.28] tracking-tight" data-i18n="hero_headline">
-            أحوّل البيانات الصحية المعقدة إلى قرارات واضحة، وأمكّن الصيادلة والقطاع الصحي من بناء مسار تحليلي متين.
+            أحوّل البيانات الصحية المعقدة إلى قرارات واضحة، وأمكّن الصيادلة والقطاع الصحي من بناء مسار تحليلي متين
           </h1>
 
           <!-- Philosophy Motto Highlight -->
@@ -351,7 +379,7 @@
 
             <!-- Stage Explanation Caption -->
             <p id="heroStageCaption" class="text-xs text-brandIvory/90 mt-3 leading-relaxed bg-brandNavy-dark/50 rounded-xl p-3 border border-brandSteel/20" data-i18n="stage_1_desc">
-              جداول متفرقة ومصادر غير متجانسة تحتاج إلى فهم السياق الصحي أولاً قبل أي معالجة تقنية.
+              جداول متفرقة ومصادر غير متجانسة تحتاج إلى فهم السياق الصحي أولاً قبل أي معالجة تقنية
             </p>
           </div>
         </div>
@@ -413,7 +441,7 @@
           </div>
         </div>
 
-        <!-- Card 2: Interactive Dashboard Game (5 Questions within 1 Healthcare Scenario) -->
+        <!-- Card 2: Interactive Dashboard Game (Case 1 / 5 Questions) -->
         <div class="interactive-card reveal-up bg-white rounded-3xl border border-brandIvory p-6 sm:p-8 flex flex-col justify-between">
           <div class="space-y-4">
             <div class="flex items-center justify-between">
@@ -428,12 +456,12 @@
             <h3 class="text-xl font-bold text-brandNavy" data-i18n="card2_title">لعبة الداشبورد التفاعلي (Healthcare Data Detective)</h3>
 
             <p class="text-brandNavy/80 text-sm sm:text-base leading-relaxed" data-i18n="card2_desc">
-              خمسة أسئلة تطبيقية ضمن سيناريو صحي واحد تختبر من خلالها أثر الفلاتر على الأرقام، وتتحقق من جودة البيانات قبل اتخاذ القرار.
+              خمسة أسئلة تطبيقية ضمن القضية 1 · خدعة أرقام المبيعات، تختبر من خلالها قراءة الأرقام وجودة البيانات قبل اتخاذ القرار.
             </p>
 
             <div class="flex flex-wrap items-center gap-2 pt-2 font-mono text-xs text-brandNavy" dir="ltr">
-              <span class="px-2.5 py-1 rounded-lg bg-brandIvory-light border border-brandIvory">1 Healthcare Scenario</span>
-              <span class="px-2.5 py-1 rounded-lg bg-brandIvory-light border border-brandIvory">5 Analytical Questions</span>
+              <span class="px-2.5 py-1 rounded-lg bg-brandIvory-light border border-brandIvory">Case 1</span>
+              <span class="px-2.5 py-1 rounded-lg bg-brandIvory-light border border-brandIvory">5 Questions</span>
             </div>
           </div>
 
@@ -499,14 +527,14 @@
           </div>
         </article>
 
-        <!-- Impact Card 2: FDA FAERS (2015-2025) with Python, ML & XGBoost -->
+        <!-- Impact Card 2: FDA FAERS (2015-2025) with Python & Machine Learning -->
         <article class="interactive-card reveal-up rounded-3xl bg-brandIvory-light border border-brandIvory p-6 sm:p-8 flex flex-col justify-between space-y-6">
           <div class="space-y-4">
             <div class="flex flex-wrap items-center justify-between gap-2">
               <span class="px-3 py-1 rounded-full bg-brandNavy text-brandIvory-light text-xs font-semibold" data-i18n="imp2_badge">
                 سلامة الأدوية (FDA FAERS)
               </span>
-              <span class="font-mono text-xs text-brandSteel font-semibold" dir="ltr">Python • ML • XGBoost</span>
+              <span class="font-mono text-xs text-brandSteel font-semibold" dir="ltr">Python • Machine Learning</span>
             </div>
 
             <h3 class="text-2xl sm:text-3xl font-bold text-brandNavy font-mono tracking-tight" dir="ltr">
@@ -514,7 +542,7 @@
             </h3>
 
             <p class="text-brandNavy/80 text-sm sm:text-base leading-relaxed" data-i18n="imp2_desc">
-              قيادة التحليل الكمي، بناء مسارات المعالجة باستخدام Python وتعلم الآلة (Machine Learning & XGBoost)، وتدريب وتوجيه فريق العمل لاكتشاف إشارات الأعراض الجانبية عبر بيانات دوائية تمتد لعشر سنوات.
+              قيادة التحليل الكمي، بناء مسارات المعالجة باستخدام Python وتعلم الآلة (Machine Learning)، وتدريب وتوجيه فريق العمل لاكتشاف إشارات الأعراض الجانبية عبر بيانات دوائية تمتد لعشر سنوات.
             </p>
           </div>
 
@@ -535,7 +563,7 @@
             </div>
             <div class="flex justify-between text-[11px] font-mono text-brandSteel" dir="ltr">
               <span>2015</span>
-              <span>XGBoost Signal Detection</span>
+              <span>ML Signal Detection</span>
               <span>2025</span>
             </div>
           </div>
@@ -734,33 +762,33 @@
             <p class="text-xs font-mono uppercase tracking-wider text-brandSteel mb-4" data-i18n="b2b_scopes_label">نطاقات العمل والاستشارات المتاحة</p>
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5">
               
-              <div class="p-4 rounded-2xl bg-brandNavy-dark/70 border border-brandSteel/25 flex items-start gap-3">
-                <span class="font-mono text-xs font-bold text-brandIvory bg-brandBurgundy px-2 py-0.5 rounded-md mt-0.5" dir="ltr">01</span>
+              <div class="p-4 rounded-2xl bg-brandNavy-dark/70 border border-brandSteel/25 flex items-center gap-3 h-full">
+                <span class="font-mono text-xs font-bold text-brandIvory bg-brandBurgundy px-2 py-0.5 rounded-md" dir="ltr">01</span>
                 <span class="text-xs sm:text-sm font-medium text-brandIvory-light" data-i18n="scope_1">تنظيف وتنظيم البيانات (Data Cleaning & Structuring)</span>
               </div>
 
-              <div class="p-4 rounded-2xl bg-brandNavy-dark/70 border border-brandSteel/25 flex items-start gap-3">
-                <span class="font-mono text-xs font-bold text-brandIvory bg-brandBurgundy px-2 py-0.5 rounded-md mt-0.5" dir="ltr">02</span>
+              <div class="p-4 rounded-2xl bg-brandNavy-dark/70 border border-brandSteel/25 flex items-center gap-3 h-full">
+                <span class="font-mono text-xs font-bold text-brandIvory bg-brandBurgundy px-2 py-0.5 rounded-md" dir="ltr">02</span>
                 <span class="text-xs sm:text-sm font-medium text-brandIvory-light" data-i18n="scope_2">أتمتة التقارير وخطوط البيانات (ETL & Automation)</span>
               </div>
 
-              <div class="p-4 rounded-2xl bg-brandNavy-dark/70 border border-brandSteel/25 flex items-start gap-3">
-                <span class="font-mono text-xs font-bold text-brandIvory bg-brandBurgundy px-2 py-0.5 rounded-md mt-0.5" dir="ltr">03</span>
+              <div class="p-4 rounded-2xl bg-brandNavy-dark/70 border border-brandSteel/25 flex items-center gap-3 h-full">
+                <span class="font-mono text-xs font-bold text-brandIvory bg-brandBurgundy px-2 py-0.5 rounded-md" dir="ltr">03</span>
                 <span class="text-xs sm:text-sm font-medium text-brandIvory-light" data-i18n="scope_3">بناء لوحات متابعة تفاعلية لدعم القرار (Power BI / Tableau Dashboards)</span>
               </div>
 
-              <div class="p-4 rounded-2xl bg-brandNavy-dark/70 border border-brandSteel/25 flex items-start gap-3">
-                <span class="font-mono text-xs font-bold text-brandIvory bg-brandBurgundy px-2 py-0.5 rounded-md mt-0.5" dir="ltr">04</span>
+              <div class="p-4 rounded-2xl bg-brandNavy-dark/70 border border-brandSteel/25 flex items-center gap-3 h-full">
+                <span class="font-mono text-xs font-bold text-brandIvory bg-brandBurgundy px-2 py-0.5 rounded-md" dir="ltr">04</span>
                 <span class="text-xs sm:text-sm font-medium text-brandIvory-light" data-i18n="scope_4">تحليل إحصائي أو دراسة بيانات صحية ودوائية (Healthcare / Pharma Analytics)</span>
               </div>
 
-              <div class="p-4 rounded-2xl bg-brandNavy-dark/70 border border-brandSteel/25 flex items-start gap-3">
-                <span class="font-mono text-xs font-bold text-brandIvory bg-brandBurgundy px-2 py-0.5 rounded-md mt-0.5" dir="ltr">05</span>
+              <div class="p-4 rounded-2xl bg-brandNavy-dark/70 border border-brandSteel/25 flex items-center gap-3 h-full">
+                <span class="font-mono text-xs font-bold text-brandIvory bg-brandBurgundy px-2 py-0.5 rounded-md" dir="ltr">05</span>
                 <span class="text-xs sm:text-sm font-medium text-brandIvory-light" data-i18n="scope_5">تدريب فرق العمل على تحليل البيانات الصحية</span>
               </div>
 
-              <div class="p-4 rounded-2xl bg-brandNavy-dark/70 border border-brandSteel/25 flex items-start gap-3">
-                <span class="font-mono text-xs font-bold text-brandIvory bg-brandBurgundy px-2 py-0.5 rounded-md mt-0.5" dir="ltr">06</span>
+              <div class="p-4 rounded-2xl bg-brandNavy-dark/70 border border-brandSteel/25 flex items-center gap-3 h-full">
+                <span class="font-mono text-xs font-bold text-brandIvory bg-brandBurgundy px-2 py-0.5 rounded-md" dir="ltr">06</span>
                 <span class="text-xs sm:text-sm font-medium text-brandIvory-light" data-i18n="scope_6">استشارات تحليلية مخصصة لدعم القرار</span>
               </div>
 
@@ -835,7 +863,7 @@
               <span class="px-2.5 py-1 rounded-lg bg-white border border-brandIvory text-brandNavy font-mono text-[11px] font-medium">Tableau</span>
               <span class="px-2.5 py-1 rounded-lg bg-white border border-brandIvory text-brandNavy font-mono text-[11px] font-medium">Advanced Excel</span>
               <span class="px-2.5 py-1 rounded-lg bg-brandBurgundy-soft text-brandBurgundy font-mono text-[11px] font-semibold">Data Quality & ETL</span>
-              <span class="px-2.5 py-1 rounded-lg bg-brandBurgundy-soft text-brandBurgundy font-mono text-[11px] font-semibold">Machine Learning (XGBoost)</span>
+              <span class="px-2.5 py-1 rounded-lg bg-brandBurgundy-soft text-brandBurgundy font-mono text-[11px] font-semibold">Machine Learning</span>
             </div>
           </div>
         </div>
@@ -925,7 +953,7 @@
         nav_foundation: 'الأساس',
         nav_cta: 'ابدأ التعاون',
         hero_eyebrow: 'صيدلانية ومحللة بيانات صحية',
-        hero_headline: 'أحوّل البيانات الصحية المعقدة إلى قرارات واضحة، وأمكّن الصيادلة والقطاع الصحي من بناء مسار تحليلي متين.',
+        hero_headline: 'أحوّل البيانات الصحية المعقدة إلى قرارات واضحة، وأمكّن الصيادلة والقطاع الصحي من بناء مسار تحليلي متين',
         hero_proof: 'يتابعني أكثر من 4,400 مختص وصانع قرار على LinkedIn',
         hero_cta_primary: 'استكشف أعمالي وخدماتي',
         hero_cta_secondary: 'لاستكشاف المجال',
@@ -933,16 +961,16 @@
         stage_1: 'تشتت البيانات الخام',
         stage_2: 'التوحيد والتحليل',
         stage_3: 'قرار واضح',
-        stage_1_desc: 'جداول متفرقة ومصادر غير متجانسة تحتاج إلى فهم السياق الصحي أولاً قبل أي معالجة تقنية.',
-        stage_2_desc: 'تنظيف البيانات، ضبط الجودة، وربط المتغيرات في مسار تحليلي متماسك يكشف الأنماط الحقيقية.',
-        stage_3_desc: 'تحويل المخرجات الإحصائية إلى مؤشر تنفيذي واضح يدعم القرار بثقة ودقة.',
+        stage_1_desc: 'جداول متفرقة ومصادر غير متجانسة تحتاج إلى فهم السياق الصحي أولاً قبل أي معالجة تقنية',
+        stage_2_desc: 'تنظيف البيانات، ضبط الجودة، وربط المتغيرات في مسار تحليلي متماسك يكشف الأنماط الحقيقية',
+        stage_3_desc: 'تحويل المخرجات الإحصائية إلى مؤشر تنفيذي واضح يدعم القرار بثقة ودقة',
         explore_heading: 'لاستكشاف المجال',
         explore_subheading: 'تجارب تفاعلية عملية تساعدك على فهم مسار التعلم واختبار طريقة التفكير التحليلي في البيانات الصحية.',
         card1_title: 'خريطة الطريق التفاعلية',
         card1_desc: 'خطوات عملية تبدأ من Excel ثم SQL وصولاً إلى Python على بيانات صحية حقيقية، بوتيرة تناسب وقتك خلال أربعة إلى خمسة أسابيع.',
         card1_cta: 'افتح الخريطة',
         card2_title: 'لعبة الداشبورد التفاعلي (Healthcare Data Detective)',
-        card2_desc: 'خمسة أسئلة تطبيقية ضمن سيناريو صحي واحد تختبر من خلالها أثر الفلاتر على الأرقام، وتتحقق من جودة البيانات قبل اتخاذ القرار.',
+        card2_desc: 'خمسة أسئلة تطبيقية ضمن القضية 1 · خدعة أرقام المبيعات، تختبر من خلالها قراءة الأرقام وجودة البيانات قبل اتخاذ القرار.',
         card2_cta: 'ابدأ اللعب',
         impact_heading: 'أثر حقيقي بالأرقام',
         impact_subheading: 'نماذج مختارة من مشاريع الأتمتة والتحليل الكمي وتعلم الآلة للبيانات الصحية والدوائية والنتائج التي حققتها.',
@@ -952,7 +980,7 @@
         imp1_before: 'سابقاً: أسبوع عمل كامل',
         imp1_after: 'الآن: ~31 دقيقة',
         imp2_badge: 'سلامة الأدوية (FDA FAERS)',
-        imp2_desc: 'قيادة التحليل الكمي، بناء مسارات المعالجة باستخدام Python وتعلم الآلة (Machine Learning & XGBoost)، وتدريب وتوجيه فريق العمل لاكتشاف إشارات الأعراض الجانبية عبر بيانات دوائية تمتد لعشر سنوات.',
+        imp2_desc: 'قيادة التحليل الكمي، بناء مسارات المعالجة باستخدام Python وتعلم الآلة (Machine Learning)، وتدريب وتوجيه فريق العمل لاكتشاف إشارات الأعراض الجانبية عبر بيانات دوائية تمتد لعشر سنوات.',
         imp3_badge: 'بيانات منظمة الصحة العالمية (WHO)',
         imp3_title: '40,000+ سجل',
         imp3_desc: 'تحليل أكثر من 40,000 سجل من بيانات منظمة الصحة العالمية ومصادر محلية وعالمية باستخدام SQL لمقارنة مؤشرات السكري والأنظمة الصحية بين دول الخليج وأوروبا.',
@@ -1001,7 +1029,7 @@
         nav_foundation: 'Foundation',
         nav_cta: 'Collaborate',
         hero_eyebrow: 'Pharmacist & Healthcare Data Analyst',
-        hero_headline: 'Turning complex healthcare data into clear decisions, and empowering pharmacists and health professionals to build a solid analytical path.',
+        hero_headline: 'Turning complex healthcare data into clear decisions, and empowering pharmacists and health professionals to build a solid analytical path',
         hero_proof: 'Followed by 4,400+ professionals and decision-makers on LinkedIn',
         hero_cta_primary: 'Explore Work & Services',
         hero_cta_secondary: 'Explore the Field',
@@ -1009,16 +1037,16 @@
         stage_1: 'Scattered Raw Data',
         stage_2: 'Synthesis & Analysis',
         stage_3: 'Clear Decision',
-        stage_1_desc: 'Fragmented tables and heterogeneous sources requiring clinical context before any technical processing.',
-        stage_2_desc: 'Data cleaning, quality auditing, and connecting variables into a cohesive analytical pipeline.',
-        stage_3_desc: 'Translating statistical outputs into a clear executive indicator that supports confident action.',
+        stage_1_desc: 'Fragmented tables and heterogeneous sources requiring clinical context before any technical processing',
+        stage_2_desc: 'Data cleaning, quality auditing, and connecting variables into a cohesive analytical pipeline',
+        stage_3_desc: 'Translating statistical outputs into a clear executive indicator that supports confident action',
         explore_heading: 'Explore the Field',
         explore_subheading: 'Practical interactive experiences to map your learning path and test analytical thinking on healthcare data.',
         card1_title: 'Interactive Learning Roadmap',
         card1_desc: 'Practical steps starting with Excel, advancing to SQL, and into Python on real healthcare data, at your own pace over four to five weeks.',
         card1_cta: 'Open Roadmap',
         card2_title: 'Interactive Dashboard Game (Healthcare Data Detective)',
-        card2_desc: 'Five applied questions within a single healthcare scenario testing how filters shift metrics and auditing data quality before making decisions.',
+        card2_desc: 'Five applied questions in Case 1 · Sales numbers trick, testing how you read the numbers and audit data quality before making decisions.',
         card2_cta: 'Start Playing',
         impact_heading: 'Real Impact in Numbers',
         impact_subheading: 'Selected automation, quantitative analysis, and machine learning projects in healthcare and pharmacovigilance.',
@@ -1028,7 +1056,7 @@
         imp1_before: 'Before: Full workweek',
         imp1_after: 'Now: ~31 minutes',
         imp2_badge: 'Drug Safety (FDA FAERS)',
-        imp2_desc: 'Led quantitative analysis, built processing pipelines using Python and Machine Learning (XGBoost), and trained and mentored the team to detect adverse event signals across a decade of drug safety data.',
+        imp2_desc: 'Led quantitative analysis, built processing pipelines using Python and Machine Learning, and trained and mentored the team to detect adverse event signals across a decade of drug safety data.',
         imp3_badge: 'World Health Organization (WHO)',
         imp3_title: '40,000+ Records',
         imp3_desc: 'Analyzed over 40,000 records from WHO datasets and local/global sources using SQL to compare diabetes and health system indicators between Gulf countries and Europe.',
@@ -1088,6 +1116,7 @@
       });
 
       setHeroStage(currentHeroStage);
+      switchAudience(currentLang === 'en' ? 'organizations' : 'individuals');
 
       try {
         const u = new URL(window.location.href);
@@ -1154,6 +1183,14 @@
         panelOrg.classList.remove('hidden');
         panelInd.classList.add('hidden');
       }
+      applyAudienceOrder();
+    }
+
+    function applyAudienceOrder() {
+      const tabInd = document.getElementById('tabIndividuals');
+      const tabOrg = document.getElementById('tabOrganizations');
+      tabInd.classList.toggle('order-last', currentLang === 'en');
+      tabOrg.classList.toggle('order-first', currentLang === 'en');
     }
 
     // Build WHO 40-Dot Matrix (40 dots = 40,000+ records)
@@ -1278,16 +1315,16 @@
           <h3 class="text-xl font-bold text-brandNavy">خريطة الطريق التفاعلية (4–5 أسابيع)</h3>
           <div class="space-y-2.5 text-sm">
             <div class="p-3.5 rounded-2xl bg-brandIvory-light border border-brandIvory">
-              <strong class="text-brandNavy">الأسبوع 1–2: Excel للبيانات الصحية</strong>
-              <p class="text-xs text-brandNavy/75 mt-1">تنظيف الجداول الدوائية، الجداول المحورية، وبناء مؤشرات واضحة.</p>
+              <strong class="text-brandNavy">الأسبوع 1–2: Excel مع المشروع (أسبوع تعلّم + أسبوع مشروع)</strong>
+              <p class="text-xs text-brandNavy/75 mt-1">تنظيف الجداول الدوائية، الجداول المحورية، وبناء مؤشرات واضحة، ثم مشروع على بيانات مبيعات الأدوية.</p>
             </div>
             <div class="p-3.5 rounded-2xl bg-brandIvory-light border border-brandIvory">
-              <strong class="text-brandNavy">الأسبوع 3: استعلامات SQL</strong>
+              <strong class="text-brandNavy">الأسبوع 3: SQL (حوالي أسبوع)</strong>
               <p class="text-xs text-brandNavy/75 mt-1">استخراج البيانات من قواعد المستشفيات والصيدليات وربط الجداول بدقة.</p>
             </div>
             <div class="p-3.5 rounded-2xl bg-brandIvory-light border border-brandIvory">
-              <strong class="text-brandNavy">الأسبوع 4–5: التحليل باستخدام Python</strong>
-              <p class="text-xs text-brandNavy/75 mt-1">أتمتة الفحص، التحليل الإحصائي الاستكشافي، وتوثيق النتائج في مشروع متكامل.</p>
+              <strong class="text-brandNavy">Python: يومان + مشروع حوالي أسبوع</strong>
+              <p class="text-xs text-brandNavy/75 mt-1">تعلّم الأساسيات في يومين، ثم أتمتة الفحص، والتحليل الإحصائي الاستكشافي، وتوثيق النتائج في مشروع متكامل.</p>
             </div>
           </div>
         ` : `
@@ -1295,43 +1332,49 @@
           <h3 class="text-xl font-bold text-brandNavy">4–5 Week Healthcare Analytics Roadmap</h3>
           <div class="space-y-2.5 text-sm">
             <div class="p-3.5 rounded-2xl bg-brandIvory-light border border-brandIvory">
-              <strong class="text-brandNavy">Weeks 1–2: Excel for Healthcare Data</strong>
-              <p class="text-xs text-brandNavy/75 mt-1">Cleaning pharmaceutical tables, Pivot Tables, and building clear KPIs.</p>
+              <strong class="text-brandNavy">Weeks 1–2: Excel with Project (1 week learning + 1 week project)</strong>
+              <p class="text-xs text-brandNavy/75 mt-1">Cleaning pharmaceutical tables, Pivot Tables, and building clear KPIs, then a project on pharmaceutical sales data.</p>
             </div>
             <div class="p-3.5 rounded-2xl bg-brandIvory-light border border-brandIvory">
-              <strong class="text-brandNavy">Week 3: SQL Querying</strong>
+              <strong class="text-brandNavy">Week 3: SQL Querying (about 1 week)</strong>
               <p class="text-xs text-brandNavy/75 mt-1">Extracting and joining hospital and pharmacy datasets accurately.</p>
             </div>
             <div class="p-3.5 rounded-2xl bg-brandIvory-light border border-brandIvory">
-              <strong class="text-brandNavy">Weeks 4–5: Python Analysis</strong>
-              <p class="text-xs text-brandNavy/75 mt-1">Automating validation, exploratory statistics, and documenting an end-to-end project.</p>
+              <strong class="text-brandNavy">Python: 2 days + project about 1 week</strong>
+              <p class="text-xs text-brandNavy/75 mt-1">Learn the basics in 2 days, then automate validation, run exploratory statistics, and document an end-to-end project.</p>
             </div>
           </div>
         `,
         detective: isAr ? `
-          <span class="font-mono text-xs text-brandBurgundy font-bold" dir="ltr">HEALTHCARE DATA DETECTIVE • 1 SCENARIO / 5 QUESTIONS</span>
-          <h3 class="text-xl font-bold text-brandNavy">نموذج من أسئلة السيناريو الصحي</h3>
-          <p class="text-sm text-brandNavy/80 leading-relaxed">يُظهر الداشبورد انخفاض نسبة إعادة تنويم المرضى بنسبة 18% بعد تطبيق بروتوكول جديد، لكن إجمالي الحالات المسجلة انخفض للنصف في نفس الفترة. ما أول خطوة للتحقق؟</p>
-          <div class="space-y-2 pt-1">
-            <button onclick="showConfirmation('إجابة دقيقة. فحص اكتمال التسجيل وتغيير معايير الإدخال (Denominator Shift) يسبق اعتماد أي تحسن ظاهري في النسب.')" class="w-full text-start p-3 rounded-xl border border-brandIvory hover:border-brandBurgundy hover:bg-brandBurgundy-soft/50 text-xs sm:text-sm font-medium text-brandNavy transition-all">
-              أ) التحقق من تغيّر معايير تسجيل الحالات أو اكتمال البيانات في النظام
-            </button>
-            <button onclick="showConfirmation('انتبه لتغيّر حجم العينة الأساسي؛ النسبة المئوية قد تخفي نقصاً في تسجيل البيانات.')" class="w-full text-start p-3 rounded-xl border border-brandIvory hover:border-brandNavy text-xs sm:text-sm font-medium text-brandNavy transition-all">
-              ب) اعتماد النسبة مباشرة وعرضها في تقرير الأداء الشهري
-            </button>
+          <span class="font-mono text-xs text-brandBurgundy font-bold" dir="ltr">HEALTHCARE DATA DETECTIVE • CASE 1 / 5 QUESTIONS</span>
+          <h3 class="text-xl font-bold text-brandNavy">القضية 1 · خدعة أرقام المبيعات</h3>
+          <h4 class="text-base font-bold text-brandNavy/85">المبيعات ارتفعت 12% يعني إحنا بنكسب، صحيح؟</h4>
+          <div class="p-3.5 rounded-2xl bg-brandIvory-light border border-brandIvory">
+            <q class="block text-sm text-brandNavy/80 leading-relaxed">«مبيعاتنا ارتفعت 12% من شباط لآذار، يعني الأداء تحسّن.»</q>
+            <small class="block text-xs text-brandSteel mt-1">مدير الصيدلية، اجتماع الفريق</small>
           </div>
+          <p class="text-sm text-brandNavy/80 leading-relaxed">أنت المحلل هون، قدامك لوحة بيانات وجدول و5 أسئلة، وبنحتاجك تركز معنا وتستكشف عالم تحليل البيانات</p>
+          <div class="flex flex-wrap gap-2 text-xs text-brandNavy">
+            <span class="px-2.5 py-1 rounded-lg bg-brandIvory-light border border-brandIvory">5 أسئلة</span>
+            <span class="px-2.5 py-1 rounded-lg bg-brandIvory-light border border-brandIvory">تلميحات متاحة</span>
+            <span class="px-2.5 py-1 rounded-lg bg-brandIvory-light border border-brandIvory">محاولات مفتوحة</span>
+          </div>
+          <p class="text-sm font-semibold text-brandBurgundy">ابدأ اللغز</p>
         ` : `
-          <span class="font-mono text-xs text-brandBurgundy font-bold" dir="ltr">HEALTHCARE DATA DETECTIVE • 1 SCENARIO / 5 QUESTIONS</span>
-          <h3 class="text-xl font-bold text-brandNavy">Sample Question from the Healthcare Scenario</h3>
-          <p class="text-sm text-brandNavy/80 leading-relaxed">A dashboard reports an 18% drop in patient readmissions after a new protocol, yet total logged admissions fell by half during the same period. What is your first check?</p>
-          <div class="space-y-2 pt-1">
-            <button onclick="showConfirmation('Spot on. Auditing reporting completeness and denominator shifts comes before celebrating apparent rate improvements.')" class="w-full text-start p-3 rounded-xl border border-brandIvory hover:border-brandBurgundy hover:bg-brandBurgundy-soft/50 text-xs sm:text-sm font-medium text-brandNavy transition-all">
-              A) Verify whether admission logging criteria or data completeness changed
-            </button>
-            <button onclick="showConfirmation('Watch out for denominator shifts—percentages can mask missing records.')" class="w-full text-start p-3 rounded-xl border border-brandIvory hover:border-brandNavy text-xs sm:text-sm font-medium text-brandNavy transition-all">
-              B) Present the 18% improvement directly in the monthly report
-            </button>
+          <span class="font-mono text-xs text-brandBurgundy font-bold" dir="ltr">HEALTHCARE DATA DETECTIVE • CASE 1 / 5 QUESTIONS</span>
+          <h3 class="text-xl font-bold text-brandNavy">Case 1 · Sales numbers trick</h3>
+          <h4 class="text-base font-bold text-brandNavy/85">Sales rose 12% means we're earning, right?</h4>
+          <div class="p-3.5 rounded-2xl bg-brandIvory-light border border-brandIvory">
+            <q class="block text-sm text-brandNavy/80 leading-relaxed">“Our sales rose 12% from February to March, meaning performance improved.”</q>
+            <small class="block text-xs text-brandSteel mt-1">Pharmacy manager, team meeting</small>
           </div>
+          <p class="text-sm text-brandNavy/80 leading-relaxed">You are the analyst here, in front of you is a dashboard and a table and 5 questions, and we need you to focus with us and explore the world of data analysis</p>
+          <div class="flex flex-wrap gap-2 text-xs text-brandNavy">
+            <span class="px-2.5 py-1 rounded-lg bg-brandIvory-light border border-brandIvory">5 questions</span>
+            <span class="px-2.5 py-1 rounded-lg bg-brandIvory-light border border-brandIvory">Hints available</span>
+            <span class="px-2.5 py-1 rounded-lg bg-brandIvory-light border border-brandIvory">Open attempts</span>
+          </div>
+          <p class="text-sm font-semibold text-brandBurgundy">Start the puzzle</p>
         `
       };
 
