@@ -1,6 +1,10 @@
-# Farah AbuAmra – personal hub
+# farahabuamra.github.io
 
-Single-file bilingual site (Arabic / English).
+Personal site of **Farah AbuAmra (فرح أبو عمرة)**, pharmacist and healthcare data analyst.
 
-- Arabic: https://farahabuamra.github.io/?lang=ar
-- English: https://farahabuamra.github.io/?lang=en
+- Arabic (default): https://farahabuamra.github.io/
+- English: https://farahabuamra.github.io/en/
+
+Static HTML/CSS/JS, no tracking. The two interactive tools live in their own repositories:
+[Healthcare Data Roadmap](https://farahabuamra.github.io/Healthcare-Data-Roadmap/) and
+[Healthcare Data Detective](https://farahabuamra.github.io/healthcare-data-detective/).
